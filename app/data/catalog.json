@@ -1,0 +1,44 @@
+[
+  {
+    "maKhoaHoc": "0123456789",
+    "biDanh": "khoa-hoc-backend-2345-432-233332-te-fadsfasdfdsf",
+    "tenKhoaHoc": "Khóa học Backend 2345 432 233332 te fadsfasdfdsf",
+    "moTa": "Khóa học Backend 2345",
+    "luotXem": 100,
+    "hinhAnh": "https://elearningnew.cybersoft.edu.vn/hinhanh/khoa-hoc-backend-2345-432-233332-te-fadsfasdfdsf.jpg",
+    "maNhom": "GP01",
+    "ngayTao": "05/12/2025",
+    "soLuongHocVien": 0,
+    "nguoiTao": {
+      "taiKhoan": null,
+      "hoTen": null,
+      "maLoaiNguoiDung": null,
+      "tenLoaiNguoiDung": null
+    },
+    "danhMucKhoaHoc": {
+      "maDanhMucKhoahoc": "FullStack",
+      "tenDanhMucKhoaHoc": "Lập trình Full Stack"
+    }
+  },
+  {
+    "maKhoaHoc": "01234567",
+    "biDanh": "khoa-hoc-backend-1234",
+    "tenKhoaHoc": "Khóa học Backend 1234",
+    "moTa": "Khóa học Backend 234",
+    "luotXem": null,
+    "hinhAnh": "https://elearningnew.cybersoft.edu.vn/hinhanh/khoa-hoc-backend-1234.jpg",
+    "maNhom": "GP01",
+    "ngayTao": "05/12/2025",
+    "soLuongHocVien": 0,
+    "nguoiTao": {
+      "taiKhoan": "adminn1",
+      "hoTen": "Admin",
+      "maLoaiNguoiDung": "GV",
+      "tenLoaiNguoiDung": "Giáo vụ"
+    },
+    "danhMucKhoaHoc": {
+      "maDanhMucKhoahoc": "Design",
+      "tenDanhMucKhoaHoc": "Thiết kế Web"
+    }
+  }
+]
